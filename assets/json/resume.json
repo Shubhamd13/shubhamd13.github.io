@@ -5,7 +5,7 @@
     "image": "",
     "email": "sderh001@ucr.edu",
     "phone": "+1 (951)-465-9836",
-    "summary": "Robotics researcher and software engineer (M.S. Robotics, UC Riverside) working on simulation, evaluation, and learning for robot navigation around people. First author of CrowdROS, under review at ICRA 2027.",
+    "summary": "Robotics researcher and software engineer (M.S. Robotics, UC Riverside) working on simulation, evaluation, and learning for social robot navigation. Co-first author of CrowdROS, under review at ICRA 2027.",
     "location": {
       "city": "Riverside",
       "region": "California",
@@ -32,7 +32,7 @@
       "url": "https://motion-lab.github.io/",
       "startDate": "2025-09-01",
       "endDate": "",
-      "summary": "Developing CrowdROS, a ROS 2 and Unity platform for developing and testing autonomous robot navigation in crowds (first-author paper under review).",
+      "summary": "Developing CrowdROS, a ROS 2 and Unity platform for developing and testing autonomous robot navigation in crowds (co-first-author paper under review).",
       "highlights": [
         "Wrote ROS 2 nodes in C++ with custom messages, QoS profiles, and TF2 frames; handled simulation-time sync between Unity and ROS 2.",
         "Built environment maps with slam_toolbox and integrated simulated LiDAR, RGB camera, and IMU streams.",
@@ -63,7 +63,7 @@
       "endDate": "2025-09-01",
       "summary": "Built infrastructure for human-in-the-loop autonomous driving experiments and multimodal data collection.",
       "highlights": [
-        "Built a 3-vehicle, 3-machine CARLA platform with Logitech G923 wheels for human-in-the-loop driving experiments.",
+        "Extended a 3-vehicle, 3-machine CARLA platform with Logitech G923 wheels for human-in-the-loop driving experiments.",
         "Ran a modified CARLA build in Docker that streams camera output as video instead of individual images.",
         "Developed a record-and-playback pipeline for real-time 720p simulation and high-resolution multimodal capture; recorded runs to MCAP and reviewed them in Foxglove.",
         "Mounted and wired vehicle sensors and operated sessions for real-world multi-agent driving data collection."
